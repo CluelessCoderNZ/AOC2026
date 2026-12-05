@@ -1,0 +1,12 @@
+[package]
+name = "day_01"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracing = "0.1.44"
+whakatatare.workspace = true
+anyhow = "1.0.105"
+derive_more = { version = "2.1.1", features = ["display", "from_str"] }
+iter_tools = "0.50.0"
+tracing-subscriber = "0.3.23"
