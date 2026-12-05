@@ -1,0 +1,11 @@
+[package]
+name = "day_03"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+whakatatare.workspace = true
+tracing = "0.1.44"
+nu-ansi-term = "0.50.3"
+itertools = "0.15.0"
+euclid = "0.22.14"

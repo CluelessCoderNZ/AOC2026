@@ -288,12 +288,21 @@ name = "day_02"
 version = "0.1.0"
 dependencies = [
  "itertools 0.15.0",
- "log",
  "nu-ansi-term",
  "strum",
  "strum_macros",
  "tracing",
- "tracing-macros",
+ "whakatatare",
+]
+
+[[package]]
+name = "day_03"
+version = "0.1.0"
+dependencies = [
+ "euclid",
+ "itertools 0.15.0",
+ "nu-ansi-term",
+ "tracing",
  "whakatatare",
 ]
 
@@ -1660,12 +1669,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tracing-macros"
-version = "0.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "379c276d5004d8ccded2485ba7ff97d8165ebe12f04b9a0a2dbd837a7d3034a1"
-
-[[package]]
 name = "tracing-subscriber"
 version = "0.3.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1898,7 +1901,7 @@ dependencies = [
 [[package]]
 name = "whakatatare"
 version = "0.1.0"
-source = "git+https://github.com/CluelessCoderNZ/whakatatare#4b38f26b0558fab4b347015cb71082a1ab1beae0"
+source = "git+https://github.com/CluelessCoderNZ/whakatatare#22b013ca0fef91f92d36065d3176f89f8c49ce53"
 dependencies = [
  "ansi-to-tui",
  "anyhow",
