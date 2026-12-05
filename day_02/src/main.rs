@@ -1,4 +1,4 @@
-use std::fmt::{Debug, Formatter};
+use std::fmt::Debug;
 use itertools::Itertools;
 use nu_ansi_term::Color;
 use strum::IntoEnumIterator;
