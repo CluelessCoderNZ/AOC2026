@@ -1,0 +1,12 @@
+[package]
+name = "day_02"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nu-ansi-term = "0.50.3"
+strum = "0.28.0"
+strum_macros = "0.28.0"
+whakatatare.workspace = true
+tracing = "0.1.44"
+itertools = "0.15.0"
