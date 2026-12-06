@@ -307,6 +307,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "day_04"
+version = "0.1.0"
+dependencies = [
+ "nu-ansi-term",
+ "tracing",
+ "whakatatare",
+]
+
+[[package]]
 name = "deltae"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1901,7 +1910,7 @@ dependencies = [
 [[package]]
 name = "whakatatare"
 version = "0.1.0"
-source = "git+https://github.com/CluelessCoderNZ/whakatatare#22b013ca0fef91f92d36065d3176f89f8c49ce53"
+source = "git+https://github.com/CluelessCoderNZ/whakatatare#03325f95c345a166cd67a5a2e9fbb1616eb0921c"
 dependencies = [
  "ansi-to-tui",
  "anyhow",
