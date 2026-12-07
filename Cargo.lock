@@ -316,6 +316,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "day_05"
+version = "0.1.0"
+dependencies = [
+ "iter_tools",
+ "regex",
+ "tracing",
+ "whakatatare",
+]
+
+[[package]]
 name = "deltae"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
