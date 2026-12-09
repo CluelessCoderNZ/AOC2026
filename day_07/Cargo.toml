@@ -1,0 +1,11 @@
+[package]
+name = "day_07"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iter_tools = "0.50.0"
+regex = "1.13.2"
+tracing = "0.1.44"
+whakatatare.workspace = true
+z3 = {version="0.25", features = ["gh-release"]}
