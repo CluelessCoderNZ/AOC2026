@@ -479,6 +479,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "day_08"
+version = "0.1.0"
+dependencies = [
+ "iter_tools",
+ "nu-ansi-term",
+ "tracing",
+ "whakatatare",
+]
+
+[[package]]
 name = "deflate64"
 version = "0.1.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
