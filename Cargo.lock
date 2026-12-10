@@ -482,8 +482,17 @@ dependencies = [
 name = "day_08"
 version = "0.1.0"
 dependencies = [
- "iter_tools",
  "nu-ansi-term",
+ "tracing",
+ "whakatatare",
+]
+
+[[package]]
+name = "day_09"
+version = "0.1.0"
+dependencies = [
+ "nu-ansi-term",
+ "strum",
  "tracing",
  "whakatatare",
 ]
@@ -2956,7 +2965,7 @@ dependencies = [
 [[package]]
 name = "whakatatare"
 version = "0.1.0"
-source = "git+https://github.com/CluelessCoderNZ/whakatatare#03325f95c345a166cd67a5a2e9fbb1616eb0921c"
+source = "git+https://github.com/CluelessCoderNZ/whakatatare#6143385b1fee476a89cd6d03d98cf00defe3fef0"
 dependencies = [
  "ansi-to-tui",
  "anyhow",

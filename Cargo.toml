@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["day_01", "day_02", "day_03", "day_04", "day_05", "day_06", "day_07", "day_08"]
+members = ["day_01", "day_02", "day_03", "day_04", "day_05", "day_06", "day_07", "day_08", "day_09"]
 
 [workspace.dependencies]
 whakatatare = { git = "https://github.com/CluelessCoderNZ/whakatatare", version = "0.1.0" }
