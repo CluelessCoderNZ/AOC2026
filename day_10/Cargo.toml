@@ -1,0 +1,12 @@
+[package]
+name = "day_10"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nu-ansi-term = "0.50.3"
+pathfinding = "4.17.0"
+petgraph = "0.8.3"
+strum = "0.28.0"
+tracing = "0.1.44"
+whakatatare.workspace = true
